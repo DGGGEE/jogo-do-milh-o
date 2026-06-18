@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogo do Milhão - Final</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TELA INICIAL -->
+<div id="startScreen" class="screen">
+  <h1>💰 JOGO DO MILHÃO</h1>
+  <p>🎤 Edição Final de Estúdio</p>
+  <button onclick="startGame()">COMEÇAR</button>
+</div>
+
+<!-- JOGO -->
+<div class="game hidden" id="game">
+
+  <div class="top">
+    💵 R$ <span id="premio">0</span> |
+    🎯 Fase <span id="nivel">1</span> |
+    ⏱ <span id="tempo">15</span>s
+  </div>
+
+  <div class="moneyTree">
+    <div id="tree"></div>
+  </div>
+
+  <div class="questionBox">
+    <div id="pergunta" class="question">Preparando pergunta...</div>
+  </div>
+
+  <div id="opcoes" class="options"></div>
+
+  <div class="help">
+    <button onclick="skip()">Pular</button>
+    <button onclick="fifty()">50/50</button>
+  </div>
+
+  <div id="msg"></div>
+
+</div>
+
+<!-- FINAL -->
+<div id="endScreen" class="screen hidden">
+  <h1 id="finalText"></h1>
+  <p id="finalMoney"></p>
+  <button onclick="location.reload()">Jogar novamente</button>
+</div>
+
+<!-- SONS -->
+<audio id="suspense" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+<audio id="win" src="https://www.soundjay.com/misc/sounds/bell-ringing-04.mp3"></audio>
+<audio id="lose" src="https://www.soundjay.com/misc/sounds/fail-buzzer-02.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
